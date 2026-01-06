@@ -1,0 +1,668 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+
+<title>Dhanashree Sul</title>
+<link rel="icon" type="image/jpeg" href="Dhanashree1.png">
+<script src="https://cdn.tailwindcss.com?plugins=forms,typography"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;family=Playfair+Display:wght@600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet"/>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet"/>
+<script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#2563EB", // Royal Blue
+              "primary-dark": "#1E40AF",
+              "background-light": "#F9FAFB",
+              "background-dark": "#111827",
+              "card-light": "#FFFFFF",
+              "card-dark": "#1F2937",
+              "text-light": "#1F2937",
+              "text-dark": "#F3F4F6",
+              "secondary-text-light": "#6B7280",
+              "secondary-text-dark": "#9CA3AF",
+            },
+            fontFamily: {
+              sans: ["Inter", "sans-serif"],
+              display: ["Playfair Display", "serif"],
+            },
+            borderRadius: {
+              DEFAULT: "0.5rem",
+              'xl': '1rem',
+              '2xl': '1.5rem',
+            },
+          },
+        },
+      };
+    </script>
+<script>
+        // Simple dark mode toggle logic
+        if (localStorage.theme === 'dark' || (!('theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+            document.documentElement.classList.add('dark')
+        } else {
+            document.documentElement.classList.remove('dark')
+        }
+        function toggleDarkMode() {
+            if (document.documentElement.classList.contains('dark')) {
+                document.documentElement.classList.remove('dark');
+                localStorage.theme = 'light';
+            } else {
+                document.documentElement.classList.add('dark');
+                localStorage.theme = 'dark';
+            }
+        }
+    </script>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-text-light dark:text-text-dark transition-colors duration-300 antialiased font-sans">
+<nav class="fixed w-full z-50 bg-card-light/80 dark:bg-card-dark/80 backdrop-blur-md border-b border-gray-200 dark:border-gray-800 transition-colors duration-300">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex items-center justify-between h-16">
+<div class="flex-shrink-0">
+<a class="font-display font-bold text-2xl text-primary tracking-tight" href="#">Dhanashree Sul.</a>
+</div>
+<div class="hidden md:block">
+<div class="ml-10 flex items-baseline space-x-8">
+<a class="hover:text-primary px-3 py-2 rounded-md text-sm font-medium transition-colors" href="#about">About</a>
+<a class="hover:text-primary px-3 py-2 rounded-md text-sm font-medium transition-colors" href="#skills">Skills</a>
+<a class="hover:text-primary px-3 py-2 rounded-md text-sm font-medium transition-colors" href="#experience">Experience</a>
+<a class="hover:text-primary px-3 py-2 rounded-md text-sm font-medium transition-colors" href="#projects">Projects</a>
+<a class="bg-primary text-white hover:bg-blue-700 px-4 py-2 rounded-full text-sm font-medium transition-all shadow-md hover:shadow-lg" href="#contact">Contact</a>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<button aria-label="Toggle Dark Mode" class="p-2 rounded-full hover:bg-gray-100 dark:hover:bg-gray-700 transition-colors" onclick="toggleDarkMode()">
+<i class="fas fa-moon dark:hidden text-gray-600"></i>
+<i class="fas fa-sun hidden dark:block text-yellow-400"></i>
+</button>
+<div class="-mr-2 flex md:hidden">
+<button aria-controls="mobile-menu" aria-expanded="false" class="inline-flex items-center justify-center p-2 rounded-md text-gray-400 hover:text-white hover:bg-gray-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-offset-gray-800 focus:ring-white" type="button">
+<span class="sr-only">Open main menu</span>
+<i class="fas fa-bars"></i>
+</button>
+</div>
+</div>
+</div>
+</div>
+</nav>
+<section class="pt-32 pb-20 lg:pt-48 lg:pb-32 relative overflow-hidden" id="about">
+<div class="absolute inset-0 z-0 opacity-10 dark:opacity-5">
+<svg class="h-full w-full" preserveAspectRatio="none" viewBox="0 0 100 100">
+<path d="M0 100 C 20 0 50 0 100 100 Z" fill="url(#gradient)"></path>
+<defs>
+<linearGradient id="gradient" x1="0%" x2="100%" y1="0%" y2="0%">
+<stop offset="0%" style="stop-color:#3B82F6;stop-opacity:1"></stop>
+<stop offset="100%" style="stop-color:#8B5CF6;stop-opacity:1"></stop>
+</linearGradient>
+</defs>
+</svg>
+</div>
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+<div class="text-center lg:text-left">
+<div class="inline-block px-4 py-1.5 mb-6 rounded-full bg-blue-100 dark:bg-blue-900/30 text-primary font-medium text-sm">
+                        Available for Opportunities
+                    </div>
+<h1 class="text-4xl sm:text-5xl lg:text-6xl font-display font-bold mb-6 leading-tight">
+                        Hi, I'm <span class="text-primary bg-clip-text text-transparent bg-gradient-to-r from-blue-600 to-indigo-600">Dhanashree Sul</span>
+</h1>
+<p class="text-xl text-secondary-text-light dark:text-secondary-text-dark mb-8 max-w-2xl mx-auto lg:mx-0 leading-relaxed">
+                        A Computer Science undergraduate committed to applying knowledge in Data Science, AI, and Full-Stack Development toward building intelligent, efficient, and scalable systems.
+                    </p>
+<div class="flex flex-wrap justify-center lg:justify-start gap-4">
+  
+  <a
+    class="bg-primary text-white px-8 py-3 rounded-full font-medium hover:bg-blue-700 transition-all shadow-lg hover:shadow-blue-500/30 transform hover:-translate-y-0.5"
+    href="#projects"
+  >
+    View Projects
+  </a>
+
+  <a
+    class="bg-white dark:bg-card-dark text-text-light dark:text-text-dark border border-gray-200 dark:border-gray-700 px-8 py-3 rounded-full font-medium hover:bg-gray-50 dark:hover:bg-gray-800 transition-all shadow-sm hover:shadow-md"
+    href="#contact"
+  >
+    Contact Me
+  </a>
+
+  <!-- Resume Download Button -->
+  <a
+    href="Dhanashree_Sul (4).pdf"
+    download
+    class="bg-gradient-to-r from-indigo-600 to-purple-600 text-white px-8 py-3 rounded-full font-medium hover:from-indigo-700 hover:to-purple-700 transition-all shadow-lg hover:shadow-purple-500/30 transform hover:-translate-y-0.5 flex items-center gap-2"
+  >
+    <i class="fas fa-download"></i>
+    Resume
+  </a>
+
+</div>
+
+<div class="mt-10 flex justify-center lg:justify-start gap-6">
+<a class="text-gray-400 hover:text-[#0077b5] transition-colors text-2xl" href="https://linkedin.com/in/dhanashree-sul" target="_blank"><i class="fab fa-linkedin"></i></a>
+<a class="text-gray-400 hover:text-gray-900 dark:hover:text-white transition-colors text-2xl" href="https://github.com/DhanashreeSSul" target="_blank"><i class="fab fa-github"></i></a>
+<a class="text-gray-400 hover:text-red-500 transition-colors text-2xl" href="mailto:suldhanashree13@gmail.com"><i class="fas fa-envelope"></i></a>
+</div>
+</div>
+<div class="relative mx-auto lg:ml-auto w-64 h-64 sm:w-80 sm:h-80 lg:w-96 lg:h-96">
+<div class="absolute inset-0 bg-gradient-to-br from-blue-500 to-purple-600 rounded-full blur-3xl opacity-20 animate-pulse"></div>
+<div class="relative w-full h-full rounded-full overflow-hidden border-4 border-white dark:border-gray-800 shadow-2xl">
+<img alt="Dhanashree Sul Portrait Placeholder" class="w-full h-full object-cover" src="Dhanashree1.png"/>
+</div>
+<div class="absolute -bottom-4 -left-4 bg-white dark:bg-card-dark p-4 rounded-xl shadow-xl border border-gray-100 dark:border-gray-700 flex items-center gap-3 animate-bounce" style="animation-duration: 3s;">
+<div class="bg-blue-100 dark:bg-blue-900/50 p-2 rounded-lg text-primary">
+<i class="fas fa-code text-xl"></i>
+</div>
+<div>
+<p class="text-xs text-secondary-text-light dark:text-secondary-text-dark font-medium">Skills</p>
+<p class="font-bold text-sm">Full Stack Web Development</p>
+</div>
+</div>
+<div class="absolute top-10 -right-8 bg-white dark:bg-card-dark p-4 rounded-xl shadow-xl border border-gray-100 dark:border-gray-700 flex items-center gap-3 animate-bounce" style="animation-duration: 4s;">
+<div class="bg-green-100 dark:bg-green-900/50 p-2 rounded-lg text-green-600">
+<i class="fas fa-database text-xl"></i>
+</div>
+<div>
+<p class="text-xs text-secondary-text-light dark:text-secondary-text-dark font-medium">Focus</p>
+<p class="font-bold text-sm">Data Science</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="py-20 bg-white dark:bg-background-dark relative" id="skills">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="text-center mb-16">
+<h2 class="text-3xl font-display font-bold text-text-light dark:text-text-dark mb-4">Technical Skills</h2>
+<div class="w-20 h-1 bg-primary mx-auto rounded-full"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+<div class="bg-gray-50 dark:bg-card-dark rounded-2xl p-8 hover:shadow-xl transition-shadow border border-gray-100 dark:border-gray-700">
+<div class="flex items-center gap-4 mb-6">
+<div class="p-3 bg-blue-100 dark:bg-blue-900/30 rounded-lg text-primary">
+<i class="fas fa-code text-2xl"></i>
+</div>
+<h3 class="text-xl font-bold">Languages</h3>
+</div>
+<div class="flex flex-wrap gap-2">
+<span class="px-3 py-1 bg-white dark:bg-gray-700 rounded-full text-sm font-medium shadow-sm border border-gray-200 dark:border-gray-600">C++</span>
+<span class="px-3 py-1 bg-white dark:bg-gray-700 rounded-full text-sm font-medium shadow-sm border border-gray-200 dark:border-gray-600">Python</span>
+<span class="px-3 py-1 bg-white dark:bg-gray-700 rounded-full text-sm font-medium shadow-sm border border-gray-200 dark:border-gray-600">Java</span>
+<span class="px-3 py-1 bg-white dark:bg-gray-700 rounded-full text-sm font-medium shadow-sm border border-gray-200 dark:border-gray-600">Kotlin</span>
+<span class="px-3 py-1 bg-white dark:bg-gray-700 rounded-full text-sm font-medium shadow-sm border border-gray-200 dark:border-gray-600">R</span>
+<span class="px-3 py-1 bg-white dark:bg-gray-700 rounded-full text-sm font-medium shadow-sm border border-gray-200 dark:border-gray-600">JavaScript</span>
+</div>
+</div>
+<div class="bg-gray-50 dark:bg-card-dark rounded-2xl p-8 hover:shadow-xl transition-shadow border border-gray-100 dark:border-gray-700">
+<div class="flex items-center gap-4 mb-6">
+<div class="p-3 bg-purple-100 dark:bg-purple-900/30 rounded-lg text-purple-600">
+<i class="fas fa-globe text-2xl"></i>
+</div>
+<h3 class="text-xl font-bold">Web Technologies</h3>
+</div>
+<div class="flex flex-wrap gap-2">
+<span class="px-3 py-1 bg-white dark:bg-gray-700 rounded-full text-sm font-medium shadow-sm border border-gray-200 dark:border-gray-600">React.js</span>
+<span class="px-3 py-1 bg-white dark:bg-gray-700 rounded-full text-sm font-medium shadow-sm border border-gray-200 dark:border-gray-600">Node.js</span>
+<span class="px-3 py-1 bg-white dark:bg-gray-700 rounded-full text-sm font-medium shadow-sm border border-gray-200 dark:border-gray-600">Express.js</span>
+<span class="px-3 py-1 bg-white dark:bg-gray-700 rounded-full text-sm font-medium shadow-sm border border-gray-200 dark:border-gray-600">HTML5</span>
+<span class="px-3 py-1 bg-white dark:bg-gray-700 rounded-full text-sm font-medium shadow-sm border border-gray-200 dark:border-gray-600">CSS3</span>
+<span class="px-3 py-1 bg-white dark:bg-gray-700 rounded-full text-sm font-medium shadow-sm border border-gray-200 dark:border-gray-600">Axios</span>
+<span class="px-3 py-1 bg-white dark:bg-gray-700 rounded-full text-sm font-medium shadow-sm border border-gray-200 dark:border-gray-600">Bootstrap</span>
+</div>
+</div>
+<div class="bg-gray-50 dark:bg-card-dark rounded-2xl p-8 hover:shadow-xl transition-shadow border border-gray-100 dark:border-gray-700">
+<div class="flex items-center gap-4 mb-6">
+<div class="p-3 bg-green-100 dark:bg-green-900/30 rounded-lg text-green-600">
+<i class="fas fa-chart-line text-2xl"></i>
+</div>
+<h3 class="text-xl font-bold">Data &amp; ML</h3>
+</div>
+<div class="flex flex-wrap gap-2">
+<span class="px-3 py-1 bg-white dark:bg-gray-700 rounded-full text-sm font-medium shadow-sm border border-gray-200 dark:border-gray-600">Pandas</span>
+<span class="px-3 py-1 bg-white dark:bg-gray-700 rounded-full text-sm font-medium shadow-sm border border-gray-200 dark:border-gray-600">NumPy</span>
+<span class="px-3 py-1 bg-white dark:bg-gray-700 rounded-full text-sm font-medium shadow-sm border border-gray-200 dark:border-gray-600">Matplotlib</span>
+<span class="px-3 py-1 bg-white dark:bg-gray-700 rounded-full text-sm font-medium shadow-sm border border-gray-200 dark:border-gray-600">Seaborn</span>
+<span class="px-3 py-1 bg-white dark:bg-gray-700 rounded-full text-sm font-medium shadow-sm border border-gray-200 dark:border-gray-600">Scikit-learn</span>
+<span class="px-3 py-1 bg-white dark:bg-gray-700 rounded-full text-sm font-medium shadow-sm border border-gray-200 dark:border-gray-600">Power BI</span>
+</div>
+</div>
+<div class="bg-gray-50 dark:bg-card-dark rounded-2xl p-8 hover:shadow-xl transition-shadow border border-gray-100 dark:border-gray-700">
+<div class="flex items-center gap-4 mb-6">
+<div class="p-3 bg-orange-100 dark:bg-orange-900/30 rounded-lg text-orange-600">
+<i class="fas fa-server text-2xl"></i>
+</div>
+<h3 class="text-xl font-bold">DB &amp; Cloud</h3>
+</div>
+<div class="flex flex-wrap gap-2">
+<span class="px-3 py-1 bg-white dark:bg-gray-700 rounded-full text-sm font-medium shadow-sm border border-gray-200 dark:border-gray-600">MySQL</span>
+<span class="px-3 py-1 bg-white dark:bg-gray-700 rounded-full text-sm font-medium shadow-sm border border-gray-200 dark:border-gray-600">PostgreSQL</span>
+<span class="px-3 py-1 bg-white dark:bg-gray-700 rounded-full text-sm font-medium shadow-sm border border-gray-200 dark:border-gray-600">MongoDB</span>
+<span class="px-3 py-1 bg-white dark:bg-gray-700 rounded-full text-sm font-medium shadow-sm border border-gray-200 dark:border-gray-600">AWS</span>
+<span class="px-3 py-1 bg-white dark:bg-gray-700 rounded-full text-sm font-medium shadow-sm border border-gray-200 dark:border-gray-600">REST APIs</span>
+<span class="px-3 py-1 bg-white dark:bg-gray-700 rounded-full text-sm font-medium shadow-sm border border-gray-200 dark:border-gray-600">Git/GitHub</span>
+</div>
+</div>
+<div class="bg-gray-50 dark:bg-card-dark rounded-2xl p-8 hover:shadow-xl transition-shadow border border-gray-100 dark:border-gray-700 md:col-span-2 lg:col-span-2">
+<div class="flex items-center gap-4 mb-6">
+<div class="p-3 bg-gray-200 dark:bg-gray-700 rounded-lg text-gray-700 dark:text-gray-300">
+<i class="fas fa-toolbox text-2xl"></i>
+</div>
+<h3 class="text-xl font-bold">Tools &amp; IDEs</h3>
+</div>
+<div class="flex flex-wrap gap-3">
+<div class="flex items-center gap-2 px-4 py-2 bg-white dark:bg-gray-700 rounded-lg border border-gray-200 dark:border-gray-600">
+<i class="fas fa-code text-blue-500"></i>
+<span class="font-medium text-sm">VS Code</span>
+</div>
+<div class="flex items-center gap-2 px-4 py-2 bg-white dark:bg-gray-700 rounded-lg border border-gray-200 dark:border-gray-600">
+<i class="fas fa-book text-orange-500"></i>
+<span class="font-medium text-sm">Jupyter Notebook</span>
+</div>
+<div class="flex items-center gap-2 px-4 py-2 bg-white dark:bg-gray-700 rounded-lg border border-gray-200 dark:border-gray-600">
+<i class="fab fa-google text-red-500"></i>
+<span class="font-medium text-sm">Google Colab</span>
+</div>
+<div class="flex items-center gap-2 px-4 py-2 bg-white dark:bg-gray-700 rounded-lg border border-gray-200 dark:border-gray-600">
+<i class="fab fa-android text-green-500"></i>
+<span class="font-medium text-sm">Android Studio</span>
+</div>
+<div class="flex items-center gap-2 px-4 py-2 bg-white dark:bg-gray-700 rounded-lg border border-gray-200 dark:border-gray-600">
+<i class="fas fa-paper-plane text-orange-600"></i>
+<span class="font-medium text-sm">Postman</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="py-20 bg-background-light dark:bg-background-dark" id="experience">
+<div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="text-center mb-16">
+<h2 class="text-3xl font-display font-bold text-text-light dark:text-text-dark mb-4">Professional Experience</h2>
+<div class="w-20 h-1 bg-primary mx-auto rounded-full"></div>
+</div>
+<div class="relative border-l-2 border-gray-200 dark:border-gray-700 ml-3 md:ml-6 space-y-12">
+<div class="relative pl-8 md:pl-12 group">
+<div class="absolute -left-[9px] top-0 w-5 h-5 bg-primary rounded-full border-4 border-white dark:border-background-dark group-hover:scale-125 transition-transform"></div>
+<div class="mb-1 flex flex-col sm:flex-row sm:items-center sm:justify-between">
+<h3 class="text-xl font-bold text-text-light dark:text-text-dark"><a href="https://drive.google.com/drive/folders/1iY5JnhAgjwks5P52-QpZPjfjSuVgFSV-?usp=sharing">Bharat Forge Ltd.</h3>
+<span class="text-sm font-medium text-primary bg-blue-50 dark:bg-blue-900/20 px-3 py-1 rounded-full w-fit">June 2025 – July 2025</span>
+</div>
+<p class="text-secondary-text-light dark:text-secondary-text-dark font-medium italic mb-4">Intern | Pune, Maharashtra</p>
+<ul class="space-y-2 text-secondary-text-light dark:text-secondary-text-dark list-disc list-outside ml-4">
+<li>Developed a web application for Kepware server configuration using Node.js, Express, React.js, and PostgreSQL.</li>
+<li>Implemented RESTful APIs and integrated frontend-backend communication with Axios.</li>
+<li>Learned and explored industrial IoT platform ThingWorx for connectivity and data visualization.</li>
+<li>Enhanced system reliability through clean code practices and thorough testing.</li>
+</ul>
+</div>
+<div class="relative pl-8 md:pl-12 group">
+<div class="absolute -left-[9px] top-0 w-5 h-5 bg-white dark:bg-gray-600 border-2 border-primary rounded-full group-hover:bg-primary transition-colors"></div>
+<div class="mb-1 flex flex-col sm:flex-row sm:items-center sm:justify-between">
+<h3 class="text-xl font-bold text-text-light dark:text-text-dark"><a href="https://rjgf.in/">Raveendra Jadhav Global Foundation (RJGF)</h3>
+<span class="text-sm font-medium text-secondary-text-light dark:text-secondary-text-dark bg-gray-100 dark:bg-gray-800 px-3 py-1 rounded-full w-fit">July 2025 – August 2025</span>
+</div>
+<p class="text-secondary-text-light dark:text-secondary-text-dark font-medium italic mb-4">Web Development Intern | Pune, Maharashtra</p>
+<ul class="space-y-2 text-secondary-text-light dark:text-secondary-text-dark list-disc list-outside ml-4">
+<li>Developed and maintained the foundation's website <strong>RJGF.in</strong> using HTML, CSS, and JavaScript for social outreach initiatives.</li>
+<li>Improved website responsiveness, accessibility, and SEO performance.</li>
+</ul>
+</div>
+<div class="relative pl-8 md:pl-12 group">
+<div class="absolute -left-[9px] top-0 w-5 h-5 bg-white dark:bg-gray-600 border-2 border-primary rounded-full group-hover:bg-primary transition-colors"></div>
+<div class="mb-1 flex flex-col sm:flex-row sm:items-center sm:justify-between">
+<h3 class="text-xl font-bold text-text-light dark:text-text-dark"><a href="https://pccoeacmw.hosting.acm.org/"> ACM-W Chapter, PCCOE</a></h3>
+<span class="text-sm font-medium text-secondary-text-light dark:text-secondary-text-dark bg-gray-100 dark:bg-gray-800 px-3 py-1 rounded-full w-fit">August 2024 – Present</span>
+</div>
+<p class="text-secondary-text-light dark:text-secondary-text-dark font-medium italic mb-4">Senior Webmaster | Pune, Maharashtra</p>
+<ul class="space-y-2 text-secondary-text-light dark:text-secondary-text-dark list-disc list-outside ml-4">
+<li>Maintaining the official ACM-W PCCOE website with responsive and user-focused design.</li>
+<li>Designing UI prototypes in Figma and implementing updates using HTML/CSS.</li>
+<li>Managing website content and supporting digital initiatives for chapter events.</li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+<section class="py-20 bg-gray-50 dark:bg-card-dark" id="projects">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex flex-col md:flex-row justify-between items-end mb-12">
+<div class="mb-4 md:mb-0">
+<h2 class="text-3xl font-display font-bold text-text-light dark:text-text-dark mb-2">Featured Projects</h2>
+<div class="w-20 h-1 bg-primary rounded-full"></div>
+</div>
+<p class="text-secondary-text-light dark:text-secondary-text-dark max-w-md text-right md:text-left">
+                    A collection of full-stack applications and data analysis tools I've built.
+                </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+<div class="bg-white dark:bg-background-dark rounded-xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 group flex flex-col h-full">
+<div class="h-48 bg-gradient-to-r from-blue-500 to-cyan-500 relative overflow-hidden group-hover:scale-105 transition-transform duration-500">
+<div class="absolute inset-0 flex items-center justify-center text-white opacity-20">
+<i class="fas fa-network-wired text-8xl"></i>
+</div>
+<div class="absolute bottom-4 left-4 bg-black/50 backdrop-blur-sm px-3 py-1 rounded text-xs text-white">2025</div>
+</div>
+<div class="p-6 flex-1 flex flex-col">
+<h3 class="text-xl font-bold mb-2 group-hover:text-primary transition-colors">Kepware IoT Web Application</h3>
+<p class="text-xs text-primary mb-4 font-mono">Node.js • Express.js • React.js • PostgreSQL</p>
+<p class="text-secondary-text-light dark:text-secondary-text-dark text-sm mb-6 flex-1">
+                            Developed a web application for configuring and monitoring Kepware servers, integrating industrial IoT data with ThingWorx platform.
+                        </p>
+<div class="flex items-center gap-3 mt-auto">
+<a class="text-sm font-semibold text-primary hover:text-blue-700 flex items-center gap-1" href="https://drive.google.com/drive/folders/1iY5JnhAgjwks5P52-QpZPjfjSuVgFSV-?usp=sharing" target="_blank">Details <i class="fas fa-arrow-right text-xs"></i></a>
+</div>
+</div>
+</div>
+<div class="bg-white dark:bg-background-dark rounded-xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 group flex flex-col h-full">
+  <div class="h-48 bg-gradient-to-r from-pink-500 to-rose-600 relative overflow-hidden group-hover:scale-105 transition-transform duration-500">
+    <div class="absolute inset-0 flex items-center justify-center text-white opacity-20">
+      <i class="fas fa-users text-8xl"></i>
+    </div>
+    <div class="absolute bottom-4 left-4 bg-black/50 backdrop-blur-sm px-3 py-1 rounded text-xs text-white">
+      2025
+    </div>
+  </div>
+
+  <div class="p-6 flex-1 flex flex-col">
+    <h3 class="text-xl font-bold mb-2 group-hover:text-primary transition-colors">
+      ACM-W PCCOE Website
+    </h3>
+
+    <p class="text-xs text-primary mb-4 font-mono">
+      HTML • CSS • JavaScript • Tailwind CSS
+    </p>
+
+    <p class="text-secondary-text-light dark:text-secondary-text-dark text-sm mb-6 flex-1">
+      Designed and developed the official ACM-W PCCOE website showcasing events, team members, initiatives, and activities with a modern responsive UI.
+    </p>
+
+    <div class="flex items-center gap-3 mt-auto">
+      <a
+        class="text-sm font-semibold text-primary hover:text-blue-700 flex items-center gap-1"
+        href="https://pccoeacmw.hosting.acm.org/"
+        target="_blank"
+      >
+        Live Website <i class="fas fa-arrow-right text-xs"></i>
+      </a>
+    </div>
+  </div>
+</div>
+<div class="bg-white dark:bg-background-dark rounded-xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 group flex flex-col h-full">
+  <div class="h-48 bg-gradient-to-r from-teal-500 to-green-600 relative overflow-hidden group-hover:scale-105 transition-transform duration-500">
+    <div class="absolute inset-0 flex items-center justify-center text-white opacity-20">
+      <i class="fas fa-hands-helping text-8xl"></i>
+    </div>
+    <div class="absolute bottom-4 left-4 bg-black/50 backdrop-blur-sm px-3 py-1 rounded text-xs text-white">
+      2025
+    </div>
+  </div>
+
+  <div class="p-6 flex-1 flex flex-col">
+    <h3 class="text-xl font-bold mb-2 group-hover:text-primary transition-colors">
+      RJGF Foundation Website
+    </h3>
+
+    <p class="text-xs text-primary mb-4 font-mono">
+      HTML • CSS • JavaScript • Responsive Design
+    </p>
+
+    <p class="text-secondary-text-light dark:text-secondary-text-dark text-sm mb-6 flex-1">
+      Developed the official website for Raveendra Jadhav Global Foundation highlighting social initiatives, team members, vision, and community impact.
+    </p>
+
+    <div class="flex items-center gap-3 mt-auto">
+      <a
+        class="text-sm font-semibold text-primary hover:text-blue-700 flex items-center gap-1"
+        href="https://rjgf.in/"
+        target="_blank"
+      >
+        Live Website <i class="fas fa-arrow-right text-xs"></i>
+      </a>
+    </div>
+  </div>
+</div>
+
+<div class="bg-white dark:bg-background-dark rounded-xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 group flex flex-col h-full">
+<div class="h-48 bg-gradient-to-r from-green-500 to-emerald-600 relative overflow-hidden group-hover:scale-105 transition-transform duration-500">
+<div class="absolute inset-0 flex items-center justify-center text-white opacity-20">
+<i class="fas fa-seedling text-8xl"></i>
+</div>
+<div class="absolute bottom-4 left-4 bg-black/50 backdrop-blur-sm px-3 py-1 rounded text-xs text-white">2025</div>
+</div>
+<div class="p-6 flex-1 flex flex-col">
+<h3 class="text-xl font-bold mb-2 group-hover:text-primary transition-colors">KisanVikas Community Platform</h3>
+<p class="text-xs text-primary mb-4 font-mono">Node.js • MongoDB • Handlebars • CSS</p>
+<p class="text-secondary-text-light dark:text-secondary-text-dark text-sm mb-6 flex-1">
+                            Built a farmer-focused platform offering crop guidance, government scheme recommendations, and personalized profile dashboards.
+                        </p>
+<div class="flex items-center gap-3 mt-auto">
+<a class="text-sm font-semibold text-primary hover:text-blue-700 flex items-center gap-1" href="https://github.com/DhanashreeSSul/Community_Engagement_Project" target="_blank">Details <i class="fas fa-arrow-right text-xs"></i></a>
+</div>
+</div>
+</div>
+<div class="bg-white dark:bg-background-dark rounded-xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 group flex flex-col h-full">
+<div class="h-48 bg-gradient-to-r from-red-500 to-pink-600 relative overflow-hidden group-hover:scale-105 transition-transform duration-500">
+<div class="absolute inset-0 flex items-center justify-center text-white opacity-20">
+<i class="fas fa-shield-alt text-8xl"></i>
+</div>
+<div class="absolute bottom-4 left-4 bg-black/50 backdrop-blur-sm px-3 py-1 rounded text-xs text-white">2025</div>
+</div>
+<div class="p-6 flex-1 flex flex-col">
+<h3 class="text-xl font-bold mb-2 group-hover:text-primary transition-colors">Crime Prediction Dashboard</h3>
+<p class="text-xs text-primary mb-4 font-mono">Python • Power BI • Pandas • Matplotlib</p>
+<p class="text-secondary-text-light dark:text-secondary-text-dark text-sm mb-6 flex-1">
+                            Created an ML-powered Power BI dashboard analyzing and forecasting crime patterns across Indian states for enhanced women safety.
+                        </p>
+<div class="flex items-center gap-3 mt-auto">
+<a class="text-sm font-semibold text-primary hover:text-blue-700 flex items-center gap-1" href="https://github.com/DhanashreeSSul/Crime-Prediction" target="_blank">Details <i class="fas fa-arrow-right text-xs"></i></a>
+</div>
+</div>
+</div>
+<div class="bg-white dark:bg-background-dark rounded-xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 group flex flex-col h-full">
+<div class="h-48 bg-gradient-to-r from-indigo-500 to-purple-600 relative overflow-hidden group-hover:scale-105 transition-transform duration-500">
+<div class="absolute inset-0 flex items-center justify-center text-white opacity-20">
+<i class="fas fa-wifi text-8xl"></i>
+</div>
+<div class="absolute bottom-4 left-4 bg-black/50 backdrop-blur-sm px-3 py-1 rounded text-xs text-white">2025</div>
+</div>
+<div class="p-6 flex-1 flex flex-col">
+<h3 class="text-xl font-bold mb-2 group-hover:text-primary transition-colors">TCP/UDP Simulation System</h3>
+<p class="text-xs text-primary mb-4 font-mono">Python • Tkinter • Wireshark • Socket Prog</p>
+<p class="text-secondary-text-light dark:text-secondary-text-dark text-sm mb-6 flex-1">
+                            Developed a GUI-based tool simulating TCP and UDP communications with real-time packet visualization via Wireshark.
+                        </p>
+<div class="flex items-center gap-3 mt-auto">
+<a class="text-sm font-semibold text-primary hover:text-blue-700 flex items-center gap-1" href="https://github.com/DhanashreeSSul/tcp-udp-protocol-simulation" target="_blank">Details <i class="fas fa-arrow-right text-xs"></i></a>
+</div>
+</div>
+</div>
+<div class="bg-white dark:bg-background-dark rounded-xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 group flex flex-col h-full">
+<div class="h-48 bg-gradient-to-r from-orange-400 to-yellow-500 relative overflow-hidden group-hover:scale-105 transition-transform duration-500">
+<div class="absolute inset-0 flex items-center justify-center text-white opacity-20">
+<i class="fab fa-aws text-8xl"></i>
+</div>
+<div class="absolute bottom-4 left-4 bg-black/50 backdrop-blur-sm px-3 py-1 rounded text-xs text-white">2025</div>
+</div>
+<div class="p-6 flex-1 flex flex-col">
+<h3 class="text-xl font-bold mb-2 group-hover:text-primary transition-colors">AWS Connector Tool</h3>
+<p class="text-xs text-primary mb-4 font-mono">Go Language • AWS SDK</p>
+<p class="text-secondary-text-light dark:text-secondary-text-dark text-sm mb-6 flex-1">
+                            Designed a command-line application automating AWS IAM role validation and resource management.
+                        </p>
+<div class="flex items-center gap-3 mt-auto">
+<a class="text-sm font-semibold text-primary hover:text-blue-700 flex items-center gap-1" href="https://github.com/DhanashreeSSul/aws-iam-connector" target="_blank">Details <i class="fas fa-arrow-right text-xs"></i></a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="py-20 bg-background-light dark:bg-background-dark border-t border-gray-200 dark:border-gray-800">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+<div>
+<h3 class="text-2xl font-display font-bold mb-8 flex items-center gap-3">
+<i class="fas fa-certificate text-primary"></i> Certifications
+                    </h3>
+<div class="space-y-4">
+<div class="bg-white dark:bg-card-dark p-4 rounded-xl shadow-sm border border-gray-100 dark:border-gray-700 flex justify-between items-start">
+<div>
+<h4 class="font-bold">EDGICT Certifications</h4>
+<p class="text-sm text-secondary-text-light dark:text-secondary-text-dark mt-1">IoT, Python, AI &amp; ML, Big Data Intro</p>
+</div>
+<span class="text-xs font-mono bg-gray-100 dark:bg-gray-700 px-2 py-1 rounded">2025</span>
+</div>
+<div class="bg-white dark:bg-card-dark p-4 rounded-xl shadow-sm border border-gray-100 dark:border-gray-700 flex justify-between items-start">
+<div>
+<h4 class="font-bold">Generative AI Workshop</h4>
+<p class="text-sm text-secondary-text-light dark:text-secondary-text-dark mt-1">NextWave</p>
+</div>
+<span class="text-xs font-mono bg-gray-100 dark:bg-gray-700 px-2 py-1 rounded">2025</span>
+</div>
+<div class="bg-white dark:bg-card-dark p-4 rounded-xl shadow-sm border border-gray-100 dark:border-gray-700 flex justify-between items-start">
+<div>
+<h4 class="font-bold">Cloud Computing Workshop</h4>
+<p class="text-sm text-secondary-text-light dark:text-secondary-text-dark mt-1">IIT Bombay Tech Fest</p>
+</div>
+<span class="text-xs font-mono bg-gray-100 dark:bg-gray-700 px-2 py-1 rounded">2024</span>
+</div>
+</div>
+</div>
+<div>
+<h3 class="text-2xl font-display font-bold mb-8 flex items-center gap-3">
+<i class="fas fa-trophy text-yellow-500"></i> Highlights
+                    </h3>
+<div class="space-y-4">
+<div class="bg-white dark:bg-card-dark p-4 rounded-xl shadow-sm border border-gray-100 dark:border-gray-700">
+<div class="flex justify-between">
+<h4 class="font-bold">Smart India Hackathon (SIH)</h4>
+<span class="text-xs font-mono bg-blue-100 dark:bg-blue-900/30 text-blue-700 dark:text-blue-300 px-2 py-1 rounded">2025</span>
+</div>
+<p class="text-sm text-secondary-text-light dark:text-secondary-text-dark mt-1 italic">Selected for Second Round</p>
+</div>
+<div class="bg-white dark:bg-card-dark p-4 rounded-xl shadow-sm border border-gray-100 dark:border-gray-700">
+<div class="flex justify-between">
+<h4 class="font-bold">International Indradhanush Hackathon</h4>
+<span class="text-xs font-mono bg-blue-100 dark:bg-blue-900/30 text-blue-700 dark:text-blue-300 px-2 py-1 rounded">2025</span>
+</div>
+<p class="text-sm text-secondary-text-light dark:text-secondary-text-dark mt-1 italic">Selected for Second Round</p>
+</div>
+<div class="bg-white dark:bg-card-dark p-4 rounded-xl shadow-sm border border-gray-100 dark:border-gray-700">
+<div class="flex justify-between">
+<h4 class="font-bold">COEP Mindspark'24 (FLIP IT)</h4>
+<span class="text-xs font-mono bg-green-100 dark:bg-green-900/30 text-green-700 dark:text-green-300 px-2 py-1 rounded">Winner</span>
+</div>
+<p class="text-sm text-secondary-text-light dark:text-secondary-text-dark mt-1 italic">Second Prize Winner</p>
+</div>
+<div class="bg-white dark:bg-card-dark p-4 rounded-xl shadow-sm border border-gray-100 dark:border-gray-700">
+<div class="flex justify-between">
+<h4 class="font-bold">Her Hack Hour</h4>
+<span class="text-xs font-mono bg-yellow-100 dark:bg-yellow-900/30 text-yellow-700 dark:text-yellow-300 px-2 py-1 rounded">1st Prize</span>
+</div>
+<p class="text-sm text-secondary-text-light dark:text-secondary-text-dark mt-1 italic">First Prize Winner</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="py-16 bg-gradient-to-r from-blue-600 to-indigo-700 text-white">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+    <h2 class="text-3xl font-display font-bold mb-10">Coding Profiles</h2>
+
+    <div class="flex flex-wrap justify-center gap-6">
+
+      <!-- CodeChef -->
+      <a
+        href="https://www.codechef.com/users/dhanashree50"
+        target="_blank"
+        class="group bg-white/10 backdrop-blur-sm hover:bg-white/20 px-8 py-4 rounded-xl transition-all flex flex-col items-center min-w-[160px]"
+      >
+        <i class="fas fa-code text-3xl mb-3 group-hover:scale-110 transition-transform"></i>
+        <span class="font-bold">CodeChef</span>
+      </a>
+
+      <!-- LeetCode -->
+      <a
+        href="https://leetcode.com/u/Dhanashree__13/"
+        target="_blank"
+        class="group bg-white/10 backdrop-blur-sm hover:bg-white/20 px-8 py-4 rounded-xl transition-all flex flex-col items-center min-w-[160px]"
+      >
+        <i class="fas fa-terminal text-3xl mb-3 group-hover:scale-110 transition-transform"></i>
+        <span class="font-bold">LeetCode</span>
+      </a>
+
+      <!-- HackerRank -->
+      <a
+        href="https://www.hackerrank.com/profile/suldhanashree13"
+        target="_blank"
+        class="group bg-white/10 backdrop-blur-sm hover:bg-white/20 px-8 py-4 rounded-xl transition-all flex flex-col items-center min-w-[160px]"
+      >
+        <i class="fab fa-hackerrank text-3xl mb-3 group-hover:scale-110 transition-transform"></i>
+        <span class="font-bold">HackerRank</span>
+      </a>
+
+      <!-- GeeksforGeeks -->
+      <a
+        href="https://www.geeksforgeeks.org/profile/suldhanags2z"
+        target="_blank"
+        class="group bg-white/10 backdrop-blur-sm hover:bg-white/20 px-8 py-4 rounded-xl transition-all flex flex-col items-center min-w-[160px]"
+      >
+        <i class="fas fa-laptop-code text-3xl mb-3 group-hover:scale-110 transition-transform"></i>
+        <span class="font-bold">GeeksforGeeks</span>
+      </a>
+
+    </div>
+  </div>
+</section>
+
+<footer class="bg-gray-900 text-white pt-20 pb-10" id="contact">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
+<div class="col-span-1 md:col-span-2">
+<h2 class="text-3xl font-display font-bold mb-6">Let's Connect</h2>
+<p class="text-gray-400 mb-6 max-w-md">
+                        I'm currently looking for full-time opportunities. If you have any questions or just want to say hi, feel free to drop me an email!
+                    </p>
+<a class="inline-flex items-center gap-2 text-primary font-bold hover:text-blue-400 transition-colors text-lg" href="mailto:suldhanashree13@gmail.com">
+                        suldhanashree13@gmail.com <i class="fas fa-arrow-right"></i>
+</a>
+</div>
+<div>
+<h3 class="text-lg font-bold mb-4 border-b border-gray-800 pb-2">Quick Links</h3>
+<ul class="space-y-2 text-gray-400">
+<li><a class="hover:text-white transition-colors" href="#about">About</a></li>
+<li><a class="hover:text-white transition-colors" href="#skills">Skills</a></li>
+<li><a class="hover:text-white transition-colors" href="#experience">Experience</a></li>
+<li><a class="hover:text-white transition-colors" href="#projects">Projects</a></li>
+</ul>
+</div>
+<div>
+<h3 class="text-lg font-bold mb-4 border-b border-gray-800 pb-2">Find me on</h3>
+<div class="flex gap-4">
+<a class="bg-gray-800 p-3 rounded-full hover:bg-primary transition-colors" href="https://linkedin.com/in/dhanashree-sul">
+<i class="fab fa-linkedin-in text-xl"></i>
+</a>
+<a class="bg-gray-800 p-3 rounded-full hover:bg-gray-700 transition-colors" href="https://github.com/DhanashreeSSul">
+<i class="fab fa-github text-xl"></i>
+</a>
+</div>
+<div class="mt-6">
+<h4 class="text-sm font-semibold text-gray-500 mb-2">Location</h4>
+<p class="text-gray-400 text-sm"><i class="fas fa-map-marker-alt mr-2"></i>Pune, Maharashtra 411044</p>
+</div>
+</div>
+</div>
+<div class="border-t border-gray-800 pt-8 flex flex-col md:flex-row justify-between items-center text-gray-500 text-sm">
+<p>© 2025 Dhanashree Sul. All rights reserved.</p>
+<p>Designed with <i class="fas fa-heart text-red-500 mx-1"></i> &amp; Tailwind CSS</p>
+</div>
+</div>
+</footer>
+
+</body></html>
